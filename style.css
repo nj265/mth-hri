@@ -134,3 +134,36 @@ footer .fbrand{font:700 15px var(--mono);margin-bottom:4px}
 .full summary:focus-visible{outline:2px solid var(--moss);outline-offset:2px}
 .full .body{padding:0 20px 8px;max-width:76ch;columns:2 340px;column-gap:40px}
 .full .body p{break-inside:avoid}
+
+/* ===== alignment system: one container, one 3-column grid ===== */
+:root{--maxw:1120px;--gut:max(5vw,16px);--cg:clamp(20px,3vw,40px)}
+.wrap{max-width:var(--maxw);width:100%;margin-inline:auto}
+.band,footer.band{padding-left:var(--gut);padding-right:var(--gut)}
+nav{padding-inline:var(--gut)}
+nav .wrap{padding:8px 0}
+.hero{max-width:none;margin:0;padding-inline:max(var(--gut),calc((100% - var(--maxw))/2))}
+.hrow{gap:20px var(--cg)}
+/* lede label sits in column 1, text spans columns 2–3, matching Q1/Q2/Q3 below */
+.lede-band .wrap{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px var(--cg)}
+.lede-band .lede{grid-column:2/4;max-width:none}
+.qs .wrap{gap:var(--cg)}
+/* ways: three equal columns, same gap/rules as the questions */
+.ways .wrap{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:0}
+.way{padding:24px var(--cg) 28px 0}
+.way+.way{padding-left:var(--cg)}
+.way:last-child{padding-right:0}
+/* gallery: text in column 1, slots across columns 2–3 */
+.gal{grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--cg);align-items:start}
+.gal>div:first-child{grid-column:1}
+.gal .slots{grid-column:2/4}
+.full .body{max-width:none}
+@media(max-width:860px){
+ .lede-band .wrap,.gal{grid-template-columns:minmax(0,1fr)}
+ .lede-band .lede,.gal .slots,.gal>div:first-child{grid-column:auto}
+ .ways .wrap{grid-template-columns:minmax(0,1fr)}
+ .way,.way+.way{padding:24px 0 28px}
+}
+.ways .wrap{column-gap:var(--cg)}
+.way,.way+.way,.way:last-child{padding:24px 0 28px;border-left:0;position:relative}
+.way+.way::before{content:"";position:absolute;top:0;bottom:0;left:calc(var(--cg)/-2);border-left:1px dashed var(--moss)}
+@media(max-width:860px){.way+.way::before{display:none}.way+.way{border-top:1px dashed var(--moss)}}
