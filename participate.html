@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Participate · Robots, Species, and Play-Doh</title>
+<meta name="claude:search" content="Participate page of an HRI 2027 workshop site in a lab notebook style: call for position papers, submission formats, important dates and a timed 3.5 hour schedule with proportional bars.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,ital,wght@6..72,0,300;6..72,0,400;6..72,1,300&family=Space+Mono:wght@400;700&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="brand" href="index.html">more-than-human HRI</a>
+  <div class="links">
+    <a href="participate.html" aria-current="page">Participate</a>
+    <a href="organizers.html">Organizers</a>
+  </div>
+</div></nav>
+
+<header class="band phead"><div class="wrap"><h1>Participate</h1><p class="sub">Position papers, pictorials and design artifacts welcome. No prior experience needed.</p></div></header>
+<section class="band part" id="participate">
+  <div class="wrap">
+    
+    <div class="grid">
+      <div class="box">
+        <h3>Call for participation</h3>
+        <p>We welcome position papers and design artifacts from HRI and related more-than-human, multispecies, biodesign, and critical design communities. No prior experience with robotics, more-than-human theory, or crafting is required.</p>
+        <ul class="formats">
+          <li><span class="dot"></span><span><b>Position paper</b>: 1–2 pages excluding references, ACM sigconf template</span></li>
+          <li><span class="dot"></span><span><b>Pictorial</b>: up to 4 pages, image-led</span></li>
+          <li><span class="dot"></span><span><b>Design artifact</b>: a 1-page description, with optional links to video or images</span></li>
+        </ul>
+        <p>Tell us your perspective on more-than-human HRI and your interest in the workshop. Submissions are reviewed by the organizers for relevance and potential to spark discussion. The workshop is hands-on, with Play-Doh modeling and play in the room, so at least one author of each accepted submission must attend in person. Accepted papers will be posted here with authors’ consent (non-archival).</p>
+        <p style="margin:0"><b>How to submit:</b> upload your PDF to Drive, Dropbox or OSF and share the link through our <a href="https://docs.google.com/forms/d/e/1FAIpQLSfL9AOljFl2NPNufVvsqBjuU7OpXac3L5yCQc3XYS4IS6JsCQ/viewform" target="_blank" rel="noopener">submission form →</a></p>
+      </div>
+      <div class="box">
+        <h3>Important dates</h3>
+        <ul class="dates">
+          <li><span>Submission deadline</span><span>Fri, Jan 30, 2027 · AoE</span></li>
+          <li><span>Notification</span><span>Fri, Feb 13, 2027</span></li>
+          <li><span>Camera-ready for the website</span><span>Fri, Feb 27, 2027</span></li>
+          <li><span>Workshop at HRI 2027, Santa Clara</span><span>Mon, March 8, 2027</span></li>
+        </ul>
+        <p style="margin:18px 0 0">About 10 participants are selected through position papers. Remaining seats, for 20–30 people in total, are open to registered HRI attendees, space permitting.</p>
+      </div>
+    </div>
+
+    <div class="sched">
+      <h3>What the afternoon looks like (about 3.5 hours)</h3>
+      <div class="steps" id="steps"></div>
+      <p class="access"><b>Accessibility.</b> You can contribute by making, drawing, arranging cards, describing verbally, or taking notes. Cards use large, high-contrast text and plain language. Materials and allergens are labeled, a non-wheat modeling alternative is provided, and tables leave accessible circulation space.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap">
+    <div>
+      <p class="fbrand">more-than-human HRI</p>
+      <p>Robots, Species, and Play-Doh · HRI 2027 workshop</p>
+    </div>
+    <p>Contact: Nanyi Jiang, nj265@cornell.edu<br>mth-hri.org</p>
+  </div>
+</footer>
+<script>
+{
+const steps=[
+  ['Welcome and introductions',15,'#5b574e'],
+  ['Lightning talks: accepted papers, 90 s each',45,'#2f55a4'],
+  ['Meet the decks',10,'#7b5ea7'],
+  ['Draw, make, and exchange with cards and Play-Doh',60,'#dc5f34'],
+  ['Coffee',15,'#8a8577'],
+  ['Shared table and gallery walk',40,'#2f6b35'],
+  ['Closing and next steps',25,'#b98a2e']
+];
+let at=0;const total=steps.reduce((a,s)=>a+s[1],0);
+const fmt=m=>`${Math.floor(m/60)}:${String(m%60).padStart(2,'0')}`;
+document.getElementById('steps').innerHTML=steps.map(([t,m])=>{const r=`<div class="step"><span class="t">${fmt(at)}</span><b>${t}</b><span class="m">${m} min</span><span class="bar"><i style="margin-left:${at/total*100}%;width:${m/total*100}%"></i></span></div>`;at+=m;return r}).join('');
+}
+</script>
+</body>
+</html>

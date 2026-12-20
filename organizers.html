@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Organizers · Robots, Species, and Play-Doh</title>
+<meta name="claude:search" content="Organizers page of an HRI 2027 workshop site listing eleven organizers from universities and IDEO, each with a round black-and-white portrait, affiliation in mono type and a short bio, on graph paper.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,ital,wght@6..72,0,300;6..72,0,400;6..72,1,300&family=Space+Mono:wght@400;700&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="brand" href="index.html">more-than-human HRI</a>
+  <div class="links">
+    <a href="participate.html">Participate</a>
+    <a href="organizers.html" aria-current="page">Organizers</a>
+  </div>
+</div></nav>
+
+<header class="band phead"><div class="wrap"><h1>Organizers</h1><p class="sub">HRI 2027 workshop team</p></div></header>
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    
+    <p class="team-note">The team spans more-than-human design, fabrication, HRI, STS and design practice, bringing together academia and industry across the US, Japan and Australia.</p>
+    <div class="orgs" id="orgs"></div>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap">
+    <div>
+      <p class="fbrand">more-than-human HRI</p>
+      <p>Robots, Species, and Play-Doh · HRI 2027 workshop</p>
+    </div>
+    <p>Contact: Nanyi Jiang, nj265@cornell.edu<br>mth-hri.org</p>
+  </div>
+</footer>
+<script>
+{
+const cols=['#2f6b35','#2f55a4','#dc5f34','#7b5ea7','#b98a2e','#c76b8f'];
+const shapes=['50% 46% 54% 44% / 48% 56% 44% 52%','42% 58% 46% 54% / 56% 42% 58% 44%','56% 44% 50% 50% / 40% 52% 48% 60%'];
+const orgs=[
+  ['Nanyi Jiang','Cornell University','PhD student working on more-than-human design, HRI, and STS. Primary contact.'],
+  ['Eddie Kuangqi Zhu','Cornell University','PhD student working on robotics, shape-changing materials, hybrid fabrication, and craft.'],
+  ['Jeremy Yijie Chen','IDEO','Senior interaction designer working on physical and digital interfaces.'],
+  ['Savannah Kunovsky','IDEO','Managing director working on emerging technologies.'],
+  ['Zheng Wang','Georgia Institute of Technology','PhD student working on ambivalent emotions, wearables, body sensations, and HCI.'],
+  ['Adrian Wong','The University of Sydney','Associate lecturer in emerging technologies and PhD student working on more-than-human and AI interactions.'],
+  ['Youyang Hu','The University of Tokyo','Project assistant professor working across media art, HCI, and more-than-human design.'],
+  ['Jingwen Zhu','University of California, Davis','Assistant professor working on biodesign and e-textiles.'],
+  ['Heidi Biggs','Georgia Institute of Technology','Assistant professor working on embodied experiences, feminist and queer theory, and environmental sustainability.'],
+  ['Guy Hoffman','Cornell University',''],
+  ['Malte Jung','Cornell University','Associate professor working on human–robot interaction.']
+];
+const slug=n=>n.toLowerCase().replace(/\s+/g,'-');
+const ini=n=>n.split(' ').filter((w,i,a)=>i===0||i===a.length-1).map(w=>w[0]).join('');
+document.getElementById('orgs').innerHTML=orgs.map(([n,a,b],i)=>`<div class="org"><div class="blob"><span>${ini(n)}</span><img src="img/people/${slug(n)}.jpg" alt="${n}"></div><div><h3>${n}</h3><p class="aff">${a}</p>${b?`<p class="bio">${b}</p>`:''}</div></div>`).join('');
+document.querySelectorAll('.blob img').forEach(im=>{const ok=()=>im.parentNode.classList.add('has');if(im.complete&&im.naturalWidth)ok();im.addEventListener('load',ok);im.addEventListener('error',()=>im.remove())});
+
+}
+</script>
+</body>
+</html>
