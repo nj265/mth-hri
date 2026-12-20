@@ -168,3 +168,8 @@ nav .wrap{padding:8px 0}
 .way+.way::before{content:"";position:absolute;top:0;bottom:0;left:calc(var(--cg)/-2);border-left:1px dashed var(--moss)}
 @media(max-width:860px){.way+.way::before{display:none}.way+.way{border-top:1px dashed var(--moss)}}
 .access{max-width:none}
+/* gallery (no placeholders yet): label col 1, text cols 2–3, like Motivation */
+.gal{border-top:1px dashed var(--moss);padding-top:24px;align-items:baseline}
+.gal h2{grid-column:1;font-size:clamp(28px,3vw,38px)}
+.gal p{grid-column:2/4;margin:0;color:var(--soft);font-size:17px}
+@media(max-width:860px){.gal h2,.gal p{grid-column:auto}}
