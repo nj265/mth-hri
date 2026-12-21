@@ -190,3 +190,13 @@ nav .wrap{padding:8px 0}
 @media(max-width:860px){.s-hero2,.s-lede,.s-gal2,.phead .s-ph1{display:none}.s-hero1{width:96px;top:12px;opacity:.9}.s-qs{width:80px}.phead .s-ph2{width:80px;top:20px}.gal-band{padding-bottom:110px}}
 @media print{.stk{display:none}}
 @media(max-width:600px){.s-hero1,.s-qs{display:none}}
+/* two ways to participate */
+.twoways{margin-bottom:clamp(28px,4vw,48px)}
+.twoways h3{font-size:26px;margin-bottom:14px}
+.tw{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:var(--cg);border-top:1px dashed var(--moss)}
+.tw>div{padding-top:18px;position:relative}
+.tw>div+div::before{content:"";position:absolute;top:0;bottom:0;left:calc(var(--cg)/-2);border-left:1px dashed var(--moss)}
+.tw h4{font:700 14px var(--mono);color:var(--moss);margin:0 0 8px}
+.tw p{margin:0 0 8px}
+.tw .tw-note{font-size:15px;color:var(--soft)}
+@media(max-width:700px){.tw{grid-template-columns:minmax(0,1fr)}.tw>div+div::before{display:none}.tw>div+div{border-top:1px dashed var(--moss);margin-top:18px}}
