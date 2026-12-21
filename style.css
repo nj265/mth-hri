@@ -201,3 +201,15 @@ nav .wrap{padding:8px 0}
 .tw .tw-note{font-size:15px;color:var(--soft)}
 @media(max-width:700px){.tw{grid-template-columns:minmax(0,1fr)}.tw>div+div::before{display:none}.tw>div+div{border-top:1px dashed var(--moss);margin-top:18px}}
 .team-note{max-width:44em}.org h3 a{text-decoration:none}.org h3 a:hover{text-decoration:underline}
+/* what will we make together */
+.make .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px var(--cg)}
+.make h2{grid-column:1/-1}
+.make-lede{grid-column:2/4;font:300 clamp(20px,2vw,24px)/1.45 var(--serif);margin:8px 0 20px}
+.steps3{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:var(--cg);border-top:1px dashed var(--moss)}
+.steps3>div{padding-top:18px;position:relative}
+.steps3>div+div::before{content:"";position:absolute;top:0;bottom:0;left:calc(var(--cg)/-2);border-left:1px dashed var(--moss)}
+.steps3 img{width:clamp(120px,14vw,180px);height:auto;margin:0 0 6px -8px}
+.steps3 .n{font:700 14px var(--mono);color:var(--moss)}
+.steps3 h3{font-size:30px;margin:4px 0 8px}
+.steps3 p{margin:0;color:var(--soft)}
+@media(max-width:860px){.make .wrap,.steps3{grid-template-columns:minmax(0,1fr)}.make-lede{grid-column:auto}.steps3>div+div::before{display:none}.steps3>div+div{border-top:1px dashed var(--moss);margin-top:18px}}
