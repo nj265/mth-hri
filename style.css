@@ -200,3 +200,4 @@ nav .wrap{padding:8px 0}
 .tw p{margin:0 0 8px}
 .tw .tw-note{font-size:15px;color:var(--soft)}
 @media(max-width:700px){.tw{grid-template-columns:minmax(0,1fr)}.tw>div+div::before{display:none}.tw>div+div{border-top:1px dashed var(--moss);margin-top:18px}}
+.team-note{max-width:44em}.org h3 a{text-decoration:none}.org h3 a:hover{text-decoration:underline}
