@@ -243,8 +243,8 @@ nav .wrap{padding:8px 0}
  .phead{padding-bottom:8px}
 }
 @media(max-width:600px){
- .steps3>div{display:grid;grid-template-columns:96px minmax(0,1fr);column-gap:16px;align-items:start;padding:16px 0}
- .steps3 img{grid-row:1/4;width:96px!important;height:96px!important;object-fit:contain;margin:0}
- .steps3 .n,.steps3 h3,.steps3 p{grid-column:2;margin:0}
+ .steps3>div{text-align:center;padding:18px 0 14px}
+ .steps3 img{display:block;width:auto!important;height:110px!important;max-width:70%;object-fit:contain;margin:0 auto 8px}
  .steps3 h3{margin:2px 0 4px}
+ .steps3 p{max-width:26em;margin:0 auto}
 }
