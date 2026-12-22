@@ -213,3 +213,9 @@ nav .wrap{padding:8px 0}
 .steps3 h3{font-size:30px;margin:4px 0 8px}
 .steps3 p{margin:0;color:var(--soft)}
 @media(max-width:860px){.make .wrap,.steps3{grid-template-columns:minmax(0,1fr)}.make-lede{grid-column:auto}.steps3>div+div::before{display:none}.steps3>div+div{border-top:1px dashed var(--moss);margin-top:18px}}
+/* motivation lede, 3 parts */
+.lede-band .ledes{grid-column:2/4}
+.lede-band .ledes .lede{max-width:none;margin:0 0 18px}
+.lede-band .ledes .lede.q{font-style:italic;color:var(--moss)}
+.lede-band .lede-def{font:400 18px/1.6 var(--sans);margin:0;max-width:52em}
+@media(max-width:860px){.lede-band .ledes{grid-column:auto}}
