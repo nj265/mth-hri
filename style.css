@@ -221,3 +221,24 @@ nav .wrap{padding:8px 0}
 @media(max-width:860px){.lede-band .ledes{grid-column:auto}}
 .q h3{font:500 15px/1.3 var(--sans);letter-spacing:.02em;text-transform:uppercase;color:var(--paper);margin:0 0 10px}
 .steps3 img{height:clamp(100px,11vw,140px);width:auto;max-width:100%;object-fit:contain;object-position:left center;margin-left:0}
+/* mobile tidy-up (Dec 22) */
+.gal-band{padding-bottom:clamp(40px,6vw,80px)}
+@media(max-width:600px){
+ nav .wrap{flex-wrap:nowrap;gap:12px}
+ nav .brand{font-size:13px;white-space:nowrap}
+ nav .links{gap:14px;flex-wrap:nowrap}
+ nav .links a{font-size:13px;white-space:nowrap}
+ nav .links a::before{content:"/"}
+ .cta{flex-direction:column;align-items:flex-start;gap:6px}
+ .cta .btn:not(.main){padding-left:0}
+ .dates li{grid-template-columns:minmax(0,1fr);gap:2px}
+ .dates li span:first-child{font:12px var(--mono);color:var(--soft);text-transform:uppercase;letter-spacing:.04em}
+ .band{padding-block:36px}
+ .more-band{padding-block:8px}
+ .way{padding-block:18px}
+ .steps3 img{height:110px}
+ .lede-band{padding-top:0}
+ .ways{padding-bottom:8px}
+ .gal-band{padding-top:8px}
+ .phead{padding-bottom:8px}
+}
