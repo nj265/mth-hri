@@ -216,6 +216,7 @@ nav .wrap{padding:8px 0}
 /* motivation lede, 3 parts */
 .lede-band .ledes{grid-column:2/4}
 .lede-band .ledes .lede{max-width:none;margin:0 0 18px}
-.lede-band .ledes .lede.q{font-style:italic;color:var(--moss)}
+.lede-band .ledes .lede.ask{font-style:italic;color:var(--moss)}
 .lede-band .lede-def{font:400 18px/1.6 var(--sans);margin:0;max-width:52em}
 @media(max-width:860px){.lede-band .ledes{grid-column:auto}}
+.q h3{font:500 15px/1.3 var(--sans);letter-spacing:.02em;text-transform:uppercase;color:var(--paper);margin:0 0 10px}
