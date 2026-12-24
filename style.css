@@ -248,3 +248,29 @@ nav .wrap{padding:8px 0}
  .steps3 h3{margin:2px 0 4px}
  .steps3 p{max-width:26em;margin:0 auto}
 }
+/* cards (Dec 24) */
+.deckrow{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:var(--cg);align-items:end;margin-top:36px;padding-top:28px;border-top:1px dashed var(--moss)}
+.deckrow-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.deckrow-cards img,.cgrid img{display:block;width:100%;height:auto;filter:drop-shadow(0 1px 2px rgba(29,31,27,.12));transition:transform .2s}
+.deckrow-cards a:hover img,.cgrid a:hover img{transform:translateY(-4px) rotate(-1deg)}
+.deckrow-cap{margin:0;color:var(--soft);line-height:1.6}
+.deckrow-cap .n{display:block;font:700 14px var(--mono);color:var(--moss);margin-bottom:8px}
+.deckrow-cap .more{display:block;margin-top:12px;font:700 14px var(--mono);color:var(--moss);text-decoration:none}
+.deck .wrap{border-top:1px dashed var(--moss);padding-top:24px}
+.deck-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr) auto;gap:8px var(--cg);align-items:baseline;margin-bottom:20px}
+.deck-head h2{margin:0}.deck-head p{margin:0;color:var(--soft)}
+.deck-head .count{font:13px var(--mono);color:var(--moss);white-space:nowrap}
+.sym{font-size:.6em;vertical-align:.15em}
+.deck-more-than-human .sym{color:#2c4434}.deck-robot .sym{color:#24418f}.deck-provocation .sym{color:#8e2347}
+.deck-sub{font:700 13px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--moss);margin:22px 0 10px}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px}
+.blank-note{align-self:center;margin:0;font:13px/1.5 var(--mono);color:var(--soft)}
+@media(max-width:860px){.deckrow{grid-template-columns:minmax(0,1fr)}.deck-head{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.deckrow-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.cgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.deckrow-cap{text-align:center}}
+.deck-head h2{white-space:nowrap}
+@media(max-width:600px){
+ nav .wrap{flex-wrap:wrap;gap:0 12px;padding:10px 0 2px}
+ nav .brand{width:100%}
+ nav .links{gap:18px}
+ nav .links a{min-height:36px;padding:6px 0}
+}
