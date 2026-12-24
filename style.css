@@ -269,3 +269,10 @@ nav .wrap{padding:8px 0}
 @media(max-width:600px){.deckrow-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.cgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.deckrow-cap{text-align:center}}
 .deck-head h2{white-space:nowrap}
 .ledes details.full{margin-top:28px}
+/* cards: caption left, cards right (Dec 24) */
+.deckrow{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:var(--cg);align-items:start}
+.deckrow-cap{grid-column:1;padding-right:8px}
+.deckrow-cards{grid-column:2/4}
+.deckrow-cap .n{font:300 clamp(26px,2.6vw,34px)/1.15 var(--serif);color:var(--ink);margin-bottom:14px}
+@media(max-width:860px){.deckrow{grid-template-columns:minmax(0,1fr)}.deckrow-cap,.deckrow-cards{grid-column:auto}}
+@media(max-width:600px){.deckrow-cap{text-align:left}}
