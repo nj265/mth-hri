@@ -276,3 +276,25 @@ nav .wrap{padding:8px 0}
 .deckrow-cap .n{font:300 clamp(26px,2.6vw,34px)/1.15 var(--serif);color:var(--ink);margin-bottom:14px}
 @media(max-width:860px){.deckrow{grid-template-columns:minmax(0,1fr)}.deckrow-cap,.deckrow-cards{grid-column:auto}}
 @media(max-width:600px){.deckrow-cap{text-align:left}}
+/* calmer make + cards (Dec 25) */
+.make-lede{font:400 18px/1.65 var(--sans);color:var(--soft);max-width:40em;margin:4px 0 28px}
+.steps3{border-top:0;column-gap:var(--cg)}
+.steps3>div{padding-top:0}
+.steps3>div+div::before{display:none}
+.steps3 img{height:clamp(96px,9vw,120px)}
+.steps3 h3{font-size:24px;margin:2px 0 6px}
+.steps3 p{font-size:15.5px;line-height:1.55;max-width:22em}
+.cards-band{background:rgba(223,226,211,.45);border-top:1px dashed var(--moss);border-bottom:1px dashed var(--moss)}
+.cards-band .deckrow{margin-top:0;padding-top:0;border-top:0;align-items:center}
+.cards-band .deckrow-cap h2{margin:0 0 14px}
+.cards-band .deckrow-cap p{margin:0;color:var(--soft);line-height:1.65;max-width:22em}
+.cards-band .deckrow-cards{gap:clamp(12px,1.6vw,22px)}
+@media(max-width:860px){.steps3>div+div{border-top:0;margin-top:28px}}
+@media(max-width:600px){.steps3>div{padding:0}.cards-band .deckrow{gap:20px}}
+.cards-band .deckrow-cap{color:var(--ink)}.cards-band .deckrow-cap h2{color:var(--ink)}
+/* fewer dashed lines (Dec 25) */
+.cards-band{border-top:0;border-bottom:0}
+.ways .wrap{border-top:0}
+.way+.way{border-left:0}
+@media(max-width:860px){.way+.way{border-top:0}.way{padding:14px 0 18px}}
+.way+.way::before{display:none}
